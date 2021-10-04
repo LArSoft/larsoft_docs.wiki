@@ -3,7 +3,7 @@ h1. LArSoftWiki
 
 > [[Quick Links]]
 
-*LArSoft has moved to GitHub!* [[Working with Github|Learn the new procedures]]
+*LArSoft has moved to GitHub!* [[Working with Github]]
 
 For general information on LArSoft, including links to videos and presentations, start at https://larsoft.org/
 
